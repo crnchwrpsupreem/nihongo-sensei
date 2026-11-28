@@ -1,6 +1,6 @@
 # Current Nihongo Sensei tutor context
 
-Generated: 2026-11-28T13:49:42.960613-05:00
+Generated: 2026-11-28T14:49:50.587915-05:00
 Deck root: `日本語`
 Reviewed cards published: **256**
 Currently active: **256**
