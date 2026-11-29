@@ -4,8 +4,8 @@
   "cards_per_test": 100,
   "eligible_card_count": 186,
   "file": "kaishi-game-catalog.json",
-  "generated_at": "2026-11-29T07:51:09.280798+00:00",
+  "generated_at": "2026-11-29T08:51:17.308194+00:00",
   "schema_version": 1,
-  "sha256": "c8b966db733f4e8946fe4d36d67547f563745fd0e85a4a6830b9a4bdf049c13c",
+  "sha256": "d51dd74ac3c62596ca4b299dadfd5ff824a9d022c4366502728104999a391beb",
   "test_count": 15
 }
