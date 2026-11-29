@@ -9,43 +9,43 @@
   "files": {
     "card-index.json": {
       "bytes": 222569,
-      "sha256": "ec29889ad5b34f0666d60f78a8fed1103fcf65c96aab3dc88546f9cae3d6db54"
+      "sha256": "571d16e0e0a73f4cdc029753affbfa587b35ebaee973729b14c3c7c3151725f8"
     },
     "cards-0001.json": {
       "bytes": 705103,
-      "sha256": "97d212b78765b42c2cd48ea42494f98e261b07878dc112cc16d7bbbaf75f786c"
+      "sha256": "ec20c2d16f5c2cd64dd91bbfff403658fbcc13cd2b5ded3edeb095edd310c738"
     },
     "cards-0002.json": {
       "bytes": 741685,
-      "sha256": "1ecb9dcf15a50b7c82fb87355f8f7e6964a18ea6dfdecd46b81e5b462edffc62"
+      "sha256": "c52d8b7d86f1175d199840b67f58aaea75de9bde9e2b7b89725a7c2169a4231d"
     },
     "cards-0003.json": {
       "bytes": 432642,
-      "sha256": "30e7e5e6406cc1e0e5a365dc6057265f064d409c9cbf67372532db36489cb078"
+      "sha256": "751754e497b67a671a42bd0122d1c69a8f83ecb36b12a3abdabef3bb938fbac2"
     },
     "lesson-brief.md": {
       "bytes": 997,
-      "sha256": "0289a51e63e8dd8b076ff5c8789df6cae799cfe76a2962619960d972d95cc26f"
+      "sha256": "a762264af44921beee08be6b71a8f73cf65e207d25d6c99423025a91a8872ec8"
     },
     "tutor-policy.json": {
       "bytes": 3013,
-      "sha256": "a977ad87009645bdfdb36e0692f095733193a1ff96604b09e0615b99cd25eab1"
+      "sha256": "5ed27b27bc7e2a75c9afabd2049afb159f7d5d5a1213499196cc641d4c9595b0"
     },
     "voice-corpus.txt": {
       "bytes": 10467,
-      "sha256": "999aec6ef344f65418137ecf9684fbb698aade4e6d0d2d9dacd3aef1f00665c5"
+      "sha256": "e110e4a15c2c04bd791b976e80f571c6022c8019f0f093c13cfd81d1550555fe"
     },
     "voice-session.json": {
       "bytes": 2814,
-      "sha256": "782af497ce68e5e42c01fa87cce7bca8d892885306410ce5bbd99b4e54dc77a1"
+      "sha256": "bd28a247a360187a19ef961f2a60e2eb48d9ffe987781f11fc4ff0ea5cc8d3ff"
     },
     "voice-session.txt": {
       "bytes": 2083,
-      "sha256": "8b136533be2328f1ab5d07877a626c00e77f487759c78fc66ef0ec4dd9dffcef"
+      "sha256": "ff6288d38ca6188ac7706eee642a7a5ec45b8a4c3a4e6d17a2636e773d5bdfdd"
     }
   },
-  "generated_at": "2026-11-28T18:50:16.219639-05:00",
-  "generation_id": "ec29889ad5b34f06",
+  "generated_at": "2026-11-28T19:50:21.939404-05:00",
+  "generation_id": "571d16e0e0a73f4c",
   "privacy": {
     "contains_anki_media": false,
     "contains_card_text": true,
@@ -54,7 +54,7 @@
     "contains_source_machine_paths": false,
     "public_repository": true
   },
-  "published_at": "2026-11-28T18:50:16.297337-05:00",
+  "published_at": "2026-11-28T19:50:22.015294-05:00",
   "ready": true,
   "review_event_count": 1673,
   "reviewed_card_count": 256,
