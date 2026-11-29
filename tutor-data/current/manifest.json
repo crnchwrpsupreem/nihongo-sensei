@@ -1,76 +1,60 @@
 {
-  "card_shards": [
-    "cards-0001.json",
-    "cards-0002.json",
-    "cards-0003.json"
-  ],
-  "current_active_card_count": 256,
+  "card_shards": [],
+  "current_active_card_count": 0,
   "deck_root": "日本語",
   "files": {
     "card-index.json": {
-      "bytes": 222570,
-      "sha256": "324dd9f16b9827314984539f9ba0837b9d968e301205943a07e0d8c47aca49c9"
-    },
-    "cards-0001.json": {
-      "bytes": 705100,
-      "sha256": "2fe54763867bc6cdbd583a72d350220e8fcab95e18cf75e0f197610e427ef1d0"
-    },
-    "cards-0002.json": {
-      "bytes": 741689,
-      "sha256": "e32c09a5a242e39d6665ac8311be024437b579d4907ba6e32c75437b11f0f7d0"
-    },
-    "cards-0003.json": {
-      "bytes": 432642,
-      "sha256": "47f6bbc0dd5f2466983c9dd7d5fe52c2559856a36bdf78f2b47a88e377f94511"
+      "bytes": 349,
+      "sha256": "02074124c43e269b45b90e327ecf4eeb31f94d48cc8a18ae1cf2a478f4f79639"
     },
     "lesson-brief.md": {
-      "bytes": 997,
-      "sha256": "799297d44dea9ef070f622bd92ef4f73087eec3268400f013b3df04f8c6cf7f5"
+      "bytes": 900,
+      "sha256": "1d0dbf5eb30329758074d0a581f82931dd173ae3d0c43f5f4e36c57761e0a103"
     },
     "tutor-policy.json": {
-      "bytes": 3013,
-      "sha256": "762fd0c4fc9b0cefa75fa59c60f79234a288f4a899515f3d4e540d2fb852a85e"
+      "bytes": 3009,
+      "sha256": "08d9b8c121d9fbb2cf2ffa7b46b171de6923548e903ebb2ff335e0f0f5153282"
     },
     "voice-corpus.txt": {
-      "bytes": 10461,
-      "sha256": "b36a6543d8323900adfe996af1872a9d450bc3aa3d41927454d304ef5a57fc60"
+      "bytes": 76,
+      "sha256": "bdd58afba4dc8511d89263c28f207f08a5c725736612c53c73a82430d1dfc106"
     },
     "voice-session.json": {
-      "bytes": 2814,
-      "sha256": "0721b439080d3f61801bfc6ba8ae1c2dba3b4bddd3547744904eec48e0954297"
+      "bytes": 1361,
+      "sha256": "3cc2151c51103969d0abdb862be1189c9c1b46d236634682d5c1eeefeb7fb7b6"
     },
     "voice-session.txt": {
-      "bytes": 2083,
-      "sha256": "a06b7157be2e56d2184c8db3edea27678c8587381fa352c2ded5407934e8e65c"
+      "bytes": 1422,
+      "sha256": "b7f123d97bce38e907c58f4011ea1c4b5f1f2c5e04fc43b5c04f19da0c60e2b0"
     }
   },
-  "generated_at": "2026-11-29T12:52:23.671459-05:00",
-  "generation_id": "324dd9f16b982731",
+  "generated_at": "2026-11-29T13:53:24.946118-05:00",
+  "generation_id": "02074124c43e269b",
   "privacy": {
     "contains_anki_media": false,
-    "contains_card_text": true,
+    "contains_card_text": false,
     "contains_credentials": false,
-    "contains_review_history": true,
+    "contains_review_history": false,
     "contains_source_machine_paths": false,
     "public_repository": true
   },
-  "published_at": "2026-11-29T12:52:23.751496-05:00",
-  "ready": true,
-  "review_event_count": 1673,
-  "reviewed_card_count": 256,
+  "published_at": "2026-11-29T13:53:24.985943-05:00",
+  "ready": false,
+  "review_event_count": 0,
+  "reviewed_card_count": 0,
   "schema_version": 3,
   "voice_corpus": {
     "file": "voice-corpus.txt",
-    "fresh": 48,
-    "known_words": 162,
-    "mature": 10,
-    "reinforce": 30
+    "fresh": 0,
+    "known_words": 0,
+    "mature": 0,
+    "reinforce": 0
   },
   "voice_session": {
     "data_file": "voice-session.json",
     "file": "voice-session.txt",
-    "ready": true,
-    "session_id": "eb1fca692603a366",
-    "target_count": 3
+    "ready": false,
+    "session_id": "a7594b166760e318",
+    "target_count": 0
   }
 }

@@ -1,12 +1,12 @@
 # Current Nihongo Sensei tutor context
 
-Generated: 2026-11-29T12:52:23.671459-05:00
+Generated: 2026-11-29T13:53:24.946118-05:00
 Deck root: `日本語`
-Reviewed cards published: **256**
-Currently active: **256**
+Reviewed cards published: **0**
+Currently active: **0**
 Previously reviewed and currently new: **0**
 Previously reviewed but inactive: **0**
-Review events: **1673**
+Review events: **0**
 
 Untouched cards are excluded. The `cards-NNNN.json` shards contain exact note fields, scheduling state, and review history for every published card.
 
@@ -19,18 +19,6 @@ Untouched cards are excluded. The `cards-NNNN.json` shards contain exact note fi
 
 ## Weak active items
 
-- 夜
-- 僕
-- 男
-- 姿
-- 多く
-- 今朝
-- 頭
-- 作る
-- 声
-- 知る
-- 笑う
-- ため
 
 ## Historical items most worth revisiting
 

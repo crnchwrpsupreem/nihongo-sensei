@@ -1,24 +1,10 @@
 FOCUSED VOICE SESSION
-Session: eb1fca692603a366
-Source generation: 324dd9f16b982731
-Exported: 2026-11-29T12:52:23.671459-05:00
-Latest recorded review in source: 2026-11-10T19:34:01-05:00
+Session: a7594b166760e318
+Source generation: 02074124c43e269b
+Exported: 2026-11-29T13:53:24.946118-05:00
+Latest recorded review in source: None
 Export freshness is not the date of study; difficulty describes recorded attempts.
-
-1. 声 — こえ — voice, sound
-Exact example: 彼は大きな声で話した。
-English: He spoke with a loud voice.
-Recorded evidence: 1 Again and 2 Hard in last 5 attempts; 1 lapses. Last answer again on 2026-11-10T19:28:42-05:00.
-
-2. 飲む — のむ — drink
-Exact example: 水を飲みます。
-English: I drink water.
-Recorded evidence: 1 Again and 1 Hard in last 5 attempts; 1 lapses. Last answer again on 2026-11-10T19:27:04-05:00.
-
-3. 奴 — やつ — that guy, (s)he (usu. derogatory)
-Exact example: 奴は人の言うことを聞かない。
-English: That guy doesn't listen to what others tell him.
-Recorded evidence: 1 Again and 1 Hard in last 5 attempts; 1 lapses. Last answer again on 2026-11-10T19:23:09-05:00.
+NOT READY: insufficient complete, distinct difficulty targets. Do not start or invent a lesson.
 
 SESSION RULES
 Freeze these targets for the entire call. Lead calm audio-only coaching for roughly 20–30 minutes of useful practice; do not time, pad, score, or check rewards. Use English explanations and clear Japanese; kana readings, no romaji unless requested. Assess the previous answer, explain the specific misunderstanding, then give one next spoken prompt and wait. Alternate target meaning, recall, pronunciation, and supported listening. Translate incidental words in the exact examples without adding targets. Do not require exact whole-sentence production or generate Japanese variations. Repeat = slower same prompt; explain = brief English help; easier = hint or two spoken options; recap = targets and current point; pause = stop questions until resumed. Allow silence and interruptions. On resumption or drift, recap these targets and the last unresolved point automatically. Do not require a screen or learner direction. If this printed pack is unavailable, stop rather than invent. End with progress and remaining confusion, not a claim of lasting mastery.

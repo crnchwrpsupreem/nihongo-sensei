@@ -11,12 +11,12 @@ _Automatically refreshed by the mini-PC publisher. Do not edit inside these mark
 
 | Field | Current value |
 | --- | --- |
-| Status | **Ready** |
-| Last generated | `2026-11-29T12:52:23.671459-05:00` |
-| Reviewed cards available to the tutor | **256** |
-| Currently active cards | **256** |
-| Review events | **1673** |
-| Generation | `324dd9f16b982731` |
+| Status | **Not ready** |
+| Last generated | `2026-11-29T13:53:24.946118-05:00` |
+| Reviewed cards available to the tutor | **0** |
+| Currently active cards | **0** |
+| Review events | **0** |
+| Generation | `02074124c43e269b` |
 | Current bundle | [`tutor-data/current/`](tutor-data/current/) |
 <!-- nihongo-sensei-status:end -->
 

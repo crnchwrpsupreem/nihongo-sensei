@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:52:23.671459-05:00",
+  "generated_at": "2026-11-29T13:53:24.946118-05:00",
   "lesson_sequence": [
     "focused targets",
     "guided practice",
@@ -21,10 +21,10 @@
     "japanese_composition_allowed": false,
     "lesson_priority": "fixed difficulty targets, guided audio coaching",
     "material_storage": {
-      "lexical_item_count": 245,
+      "lexical_item_count": 0,
       "location": "Ordinary Voice material is in voice-session.txt; voice-corpus.txt and cards-NNNN.json remain unchanged comprehensive resources.",
       "rule": "After the mandatory text bootstrap, ordinary Voice tutoring uses only the printed focused session and does not retrieve more targets.",
-      "sentence_pair_count": 245
+      "sentence_pair_count": 0
     },
     "novel_japanese_mode": "disabled",
     "prohibitions": [
